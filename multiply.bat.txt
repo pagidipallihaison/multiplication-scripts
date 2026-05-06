@@ -1,0 +1,11 @@
+@echo off
+echo Enter first number:
+set /p num1=
+
+echo Enter second number:
+set /p num2=
+
+set /a result=%num1% * %num2%
+
+echo Result = %result%
+pause
